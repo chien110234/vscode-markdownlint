@@ -43,10 +43,10 @@
 	"browser": "./bundle.web",
 	"dependencies": {
 		"ignore": "5.3.0",
-		"js-yaml": "4.1.0",
+		"js-yaml": "4.2.0",
 		"jsonc-parser": "3.2.0",
 		"markdownlint-cli2": "0.11.0",
-		"minimatch": "9.0.3"
+		"minimatch": "9.0.7"
 	},
 	"devDependencies": {
 		"@types/vscode": "1.75.0",
@@ -60,7 +60,7 @@
 		"terser-webpack-plugin": "5.3.9",
 		"util": "0.12.5",
 		"vsce": "2.15.0",
-		"webpack": "5.89.0",
+		"webpack": "5.104.1",
 		"webpack-cli": "5.1.4"
 	},
 	"keywords": [
